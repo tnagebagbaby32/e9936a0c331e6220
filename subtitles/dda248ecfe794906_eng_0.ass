@@ -1,0 +1,358 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.64,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.24,0:00:08.28,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.36,0:00:11.24,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:12.28,0:00:14.00,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.08,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.72,0:00:20.60,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.48,0:00:24.76,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.92,0:00:28.56,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.64,0:00:31.04,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.76,0:00:34.76,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.84,0:00:37.12,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.96,0:00:42.68,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:06.88,0:01:08.84,Default,,0,0,0,,{\i1}And our hero{\i0}
+Dialogue: 0,0:01:32.76,0:01:34.04,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:01:35.36,0:01:37.08,Default,,0,0,0,,So, you're awake, BoBoiBoy!
+Dialogue: 0,0:01:42.20,0:01:43.28,Default,,0,0,0,,You!
+Dialogue: 0,0:01:43.36,0:01:45.40,Default,,0,0,0,,Didn't I defeat you already?
+Dialogue: 0,0:01:45.48,0:01:47.20,Default,,0,0,0,,You? Defeat me?
+Dialogue: 0,0:01:49.36,0:01:51.04,Default,,0,0,0,,No, BoBoiBoy!
+Dialogue: 0,0:01:51.12,0:01:53.04,Default,,0,0,0,,AFTER ADU DU WAS BURIED…
+Dialogue: 0,0:01:53.12,0:01:54.52,Default,,0,0,0,,You're awesome, BoBoiBoy!
+Dialogue: 0,0:01:54.60,0:01:56.92,Default,,0,0,0,,Those were some great moves!
+Dialogue: 0,0:01:57.00,0:01:59.80,Default,,0,0,0,,It's so dark. Am I dead?
+Dialogue: 0,0:01:59.88,0:02:01.36,Default,,0,0,0,,Not yet!
+Dialogue: 0,0:02:02.20,0:02:04.36,Default,,0,0,0,,Who's that? Please don't hurt me!
+Dialogue: 0,0:02:04.44,0:02:06.12,Default,,0,0,0,,I'm your boss!
+Dialogue: 0,0:02:06.84,0:02:09.08,Default,,0,0,0,,Mr. Boss!\NDid you hear that voice just now?
+Dialogue: 0,0:02:10.00,0:02:11.36,Default,,0,0,0,,That was my voice!
+Dialogue: 0,0:02:11.44,0:02:13.32,Default,,0,0,0,,My mouth was filled with dirt just now.
+Dialogue: 0,0:02:13.92,0:02:16.88,Default,,0,0,0,,How are we going to defeat BoBoiBoy?\NHe has already split into three!
+Dialogue: 0,0:02:18.00,0:02:20.04,Default,,0,0,0,,I have an idea!
+Dialogue: 0,0:02:20.12,0:02:22.52,Default,,0,0,0,,We'll use his weakness!
+Dialogue: 0,0:02:31.36,0:02:33.96,Default,,0,0,0,,That's why I kidnapped you!
+Dialogue: 0,0:02:34.04,0:02:37.40,Default,,0,0,0,,So you three can't recombine!
+Dialogue: 0,0:02:37.48,0:02:40.48,Default,,0,0,0,,This will make you\Nlose your memory forever.
+Dialogue: 0,0:02:40.56,0:02:41.92,Default,,0,0,0,,Curse you!
+Dialogue: 0,0:02:44.96,0:02:46.44,Default,,0,0,0,,Oh, did I get it wrong?
+Dialogue: 0,0:02:49.00,0:02:50.72,Default,,0,0,0,,Now I remember!
+Dialogue: 0,0:02:52.16,0:02:53.40,Default,,0,0,0,,It's Adu Du!
+Dialogue: 0,0:02:54.12,0:02:55.20,Default,,0,0,0,,Ouch…
+Dialogue: 0,0:02:58.28,0:03:01.24,Default,,0,0,0,,Laugh while you still can!
+Dialogue: 0,0:03:01.32,0:03:04.52,Default,,0,0,0,,But don't forget, I have these four items!
+Dialogue: 0,0:03:05.24,0:03:06.08,Default,,0,0,0,,Four items?
+Dialogue: 0,0:03:06.16,0:03:09.68,Default,,0,0,0,,Yes. I have Tok Aba's cocoa!
+Dialogue: 0,0:03:09.76,0:03:12.00,Default,,0,0,0,,I have Super Probe!
+Dialogue: 0,0:03:12.08,0:03:13.72,Default,,0,0,0,,I've kidnapped you!
+Dialogue: 0,0:03:13.80,0:03:15.96,Default,,0,0,0,,And the most important thing is,
+Dialogue: 0,0:03:16.04,0:03:19.64,Default,,0,0,0,,I have Tok Aba's {\i1}Secret Recipe Book!{\i0}
+Dialogue: 0,0:03:22.56,0:03:25.04,Default,,0,0,0,,-Adu Du has your {\i1}Secret Recipe Book?{\i0}\N-Yes.
+Dialogue: 0,0:03:25.12,0:03:26.64,Default,,0,0,0,,He got hold of it just now.
+Dialogue: 0,0:03:26.72,0:03:28.40,Default,,0,0,0,,With this {\i1}Secret Recipe Book…{\i0}
+Dialogue: 0,0:03:29.24,0:03:30.12,Default,,0,0,0,,{\i1}Secret Recipe Book?{\i0}
+Dialogue: 0,0:03:30.20,0:03:33.00,Default,,0,0,0,,…I'll know Tok Aba's secret recipe!
+Dialogue: 0,0:03:33.08,0:03:34.32,Default,,0,0,0,,We're finished!
+Dialogue: 0,0:03:34.40,0:03:37.40,Default,,0,0,0,,And I will be invincible!
+Dialogue: 0,0:03:38.28,0:03:39.44,Default,,0,0,0,,What do we do?
+Dialogue: 0,0:03:39.52,0:03:40.76,Default,,0,0,0,,Witness this!
+Dialogue: 0,0:03:40.84,0:03:43.28,Default,,0,0,0,,Tok Aba's secret recipe!
+Dialogue: 0,0:03:43.36,0:03:46.88,Default,,0,0,0,,"Morning. Gopal owes 3,50 ringgit.
+Dialogue: 0,0:03:48.80,0:03:52.08,Default,,0,0,0,,Afternoon. Gopal owes 7,20 ringgit.
+Dialogue: 0,0:03:52.16,0:03:55.96,Default,,0,0,0,,Night. He owes 5,90 ringgit!
+Dialogue: 0,0:03:56.04,0:03:59.20,Default,,0,0,0,,Footnote.\NHe hasn't paid for three months!"
+Dialogue: 0,0:03:59.28,0:04:01.52,Default,,0,0,0,,What kind of recipe is that?
+Dialogue: 0,0:04:01.60,0:04:03.48,Default,,0,0,0,,A recipe for destruction…
+Dialogue: 0,0:04:03.56,0:04:04.96,Default,,0,0,0,,Wait, what kind of book is this?
+Dialogue: 0,0:04:05.04,0:04:07.48,Default,,0,0,0,,That's just my book\Nfor keeping tabs on debts.
+Dialogue: 0,0:04:07.56,0:04:08.60,Default,,0,0,0,,It'll be fine.
+Dialogue: 0,0:04:08.68,0:04:10.20,Default,,0,0,0,,What? Debt book?
+Dialogue: 0,0:04:12.80,0:04:13.92,Default,,0,0,0,,Tell me!
+Dialogue: 0,0:04:14.00,0:04:16.20,Default,,0,0,0,,What is Tok Aba's secret recipe?
+Dialogue: 0,0:04:17.72,0:04:19.44,Default,,0,0,0,,TOK ABA'S COCOA SHOP
+Dialogue: 0,0:04:19.52,0:04:20.48,Default,,0,0,0,,What's with you?
+Dialogue: 0,0:04:20.56,0:04:22.96,Default,,0,0,0,,The debt book is gone,\Nand I'm not in debt to you!
+Dialogue: 0,0:04:23.04,0:04:25.68,Default,,0,0,0,,You're being a smarty-pants now?\NI remember it all.
+Dialogue: 0,0:04:25.76,0:04:28.44,Default,,0,0,0,,Your debt is 32,75 ringgit.
+Dialogue: 0,0:04:29.20,0:04:30.44,Default,,0,0,0,,Oh no…
+Dialogue: 0,0:04:31.12,0:04:32.44,Default,,0,0,0,,You can't escape, Gopal!
+Dialogue: 0,0:04:32.52,0:04:35.84,Default,,0,0,0,,But, Tok, why write it down in that book\Nif you can remember it?
+Dialogue: 0,0:04:35.92,0:04:40.56,Default,,0,0,0,,Well, because once BoBoiBoy is grown up,\NI'm going to give the shop to him.
+Dialogue: 0,0:04:40.64,0:04:44.28,Default,,0,0,0,,He has to know\Nwho hasn't paid their debts yet.
+Dialogue: 0,0:04:44.36,0:04:47.60,Default,,0,0,0,,By that time I'll be working.\NI'll have the money to pay by then.
+Dialogue: 0,0:04:47.68,0:04:49.04,Default,,0,0,0,,Yeah, right…
+Dialogue: 0,0:04:49.84,0:04:52.04,Default,,0,0,0,,Tok Aba! The BoBoiBoys are fighting!
+Dialogue: 0,0:04:53.08,0:04:54.84,Default,,0,0,0,,Vortex Storm!
+Dialogue: 0,0:04:56.04,0:04:57.28,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:04:58.72,0:04:59.88,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:05:01.20,0:05:02.76,Default,,0,0,0,,Why are you two fighting?
+Dialogue: 0,0:05:02.84,0:05:05.36,Default,,0,0,0,,Look! He's trying\Nto disguise himself as BoBoiBoy!
+Dialogue: 0,0:05:06.08,0:05:09.36,Default,,0,0,0,,Liar! I am BoBoiBoy! You're the imposter!
+Dialogue: 0,0:05:09.44,0:05:10.80,Default,,0,0,0,,-You're the imposter!\N-No, you!
+Dialogue: 0,0:05:10.88,0:05:13.80,Default,,0,0,0,,Oh, these two…\NTheir forgetfulness is getting worse.
+Dialogue: 0,0:05:13.88,0:05:15.80,Default,,0,0,0,,This is what you call forgetting oneself.
+Dialogue: 0,0:05:16.44,0:05:18.24,Default,,0,0,0,,You think you can lie to me?
+Dialogue: 0,0:05:18.32,0:05:19.84,Default,,0,0,0,,You're the liar!
+Dialogue: 0,0:05:19.92,0:05:22.28,Default,,0,0,0,,Enough! Both of you are BoBoiBoy!
+Dialogue: 0,0:05:22.36,0:05:23.72,Default,,0,0,0,,You fake imposter!
+Dialogue: 0,0:05:23.80,0:05:24.92,Default,,0,0,0,,What did you call me?
+Dialogue: 0,0:05:25.00,0:05:27.00,Default,,0,0,0,,Earth Gloves!
+Dialogue: 0,0:05:29.92,0:05:32.16,Default,,0,0,0,,Tornado Shield!
+Dialogue: 0,0:05:34.56,0:05:37.08,Default,,0,0,0,,Wow, that is so cool!
+Dialogue: 0,0:05:37.64,0:05:39.84,Default,,0,0,0,,Looks like they get stronger\Nwhen they forget.
+Dialogue: 0,0:05:39.92,0:05:41.88,Default,,0,0,0,,Oh no! This is dangerous!
+Dialogue: 0,0:05:41.96,0:05:45.72,Default,,0,0,0,,We have to hurry and find the last one\Nand recombine them!
+Dialogue: 0,0:05:45.80,0:05:49.04,Default,,0,0,0,,But first, how do we stop their fight?
+Dialogue: 0,0:05:49.76,0:05:51.56,Default,,0,0,0,,Taste my Earth powers!
+Dialogue: 0,0:05:51.64,0:05:53.68,Default,,0,0,0,,Taste my Wind powers first!
+Dialogue: 0,0:05:53.76,0:05:56.68,Default,,0,0,0,,Taste the power of my Ear-Twist attack!
+Dialogue: 0,0:05:57.80,0:06:00.08,Default,,0,0,0,,-It hurts!\N-It hurts!
+Dialogue: 0,0:06:00.16,0:06:01.68,Default,,0,0,0,,Do you want to continue the fight?
+Dialogue: 0,0:06:01.76,0:06:03.88,Default,,0,0,0,,We'll stop! I'm sorry, Tok!
+Dialogue: 0,0:06:05.68,0:06:07.16,Default,,0,0,0,,Silence! Tell me!
+Dialogue: 0,0:06:07.24,0:06:09.40,Default,,0,0,0,,What is Tok Aba's secret recipe?
+Dialogue: 0,0:06:10.80,0:06:11.84,Default,,0,0,0,,What is it?
+Dialogue: 0,0:06:11.92,0:06:14.32,Default,,0,0,0,,Tok Aba's secret recipe?
+Dialogue: 0,0:06:15.08,0:06:17.64,Default,,0,0,0,,Tok Aba? Whose grandfather is that?
+Dialogue: 0,0:06:17.72,0:06:20.76,Default,,0,0,0,,Enough with your games!
+Dialogue: 0,0:06:20.84,0:06:22.52,Default,,0,0,0,,Games? Play what kind of games?
+Dialogue: 0,0:06:23.48,0:06:25.72,Default,,0,0,0,,Do you think I'll be fooled again?
+Dialogue: 0,0:06:25.80,0:06:28.00,Default,,0,0,0,,I will torture you
+Dialogue: 0,0:06:28.08,0:06:30.92,Default,,0,0,0,,until I get that secret recipe!
+Dialogue: 0,0:06:31.00,0:06:34.72,Default,,0,0,0,,Now,\NI'll bring you to the torture chamber.
+Dialogue: 0,0:06:35.72,0:06:37.60,Default,,0,0,0,,Release me!
+Dialogue: 0,0:06:38.20,0:06:39.44,Default,,0,0,0,,Not a chance!
+Dialogue: 0,0:06:39.52,0:06:41.40,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:06:43.68,0:06:45.68,Default,,0,0,0,,A futile effort.
+Dialogue: 0,0:06:45.76,0:06:47.48,Default,,0,0,0,,What are you going to do to me?
+Dialogue: 0,0:06:48.48,0:06:50.60,Default,,0,0,0,,I will torture you
+Dialogue: 0,0:06:50.68,0:06:53.76,Default,,0,0,0,,until you tell me what I want to hear.
+Dialogue: 0,0:06:54.68,0:06:56.00,Default,,0,0,0,,Behold!
+Dialogue: 0,0:07:27.40,0:07:28.68,Default,,0,0,0,,CONGRATULATIONS, MR. BOSS!
+Dialogue: 0,0:07:32.04,0:07:33.64,Default,,0,0,0,,You have arrived, Mr. Boss!
+Dialogue: 0,0:07:33.72,0:07:35.28,Default,,0,0,0,,What's all this?
+Dialogue: 0,0:07:36.64,0:07:39.36,Default,,0,0,0,,What have you done to this room?
+Dialogue: 0,0:07:40.00,0:07:43.32,Default,,0,0,0,,I redecorated it\Nto celebrate our victory, Mr. Boss!
+Dialogue: 0,0:07:43.40,0:07:44.64,Default,,0,0,0,,-What?\N-Why not?
+Dialogue: 0,0:07:44.72,0:07:48.72,Default,,0,0,0,,We've always been on the losing side,\Nso why not celebrate this one victory?
+Dialogue: 0,0:07:49.76,0:07:51.96,Default,,0,0,0,,Don't you know\Nthis is the torture chamber?
+Dialogue: 0,0:07:52.04,0:07:54.32,Default,,0,0,0,,Computer! Are there no other rooms?
+Dialogue: 0,0:07:55.56,0:07:56.76,Default,,0,0,0,,There are none, Boss.
+Dialogue: 0,0:08:00.00,0:08:02.44,Default,,0,0,0,,Why?
+Dialogue: 0,0:08:03.04,0:08:04.88,Default,,0,0,0,,Please, be patient, Mr. Boss! Patience!
+Dialogue: 0,0:08:04.96,0:08:06.32,Default,,0,0,0,,Take this balloon!
+Dialogue: 0,0:08:06.40,0:08:09.68,Default,,0,0,0,,Why am I stuck with you clowns?
+Dialogue: 0,0:08:09.76,0:08:11.32,Default,,0,0,0,,Oh goodness, exploding balloons!
+Dialogue: 0,0:08:16.56,0:08:19.76,Default,,0,0,0,,Boss, the data indicates that\Nhe's afraid of exploding balloons.
+Dialogue: 0,0:08:21.28,0:08:23.08,Default,,0,0,0,,I have an idea.
+Dialogue: 0,0:08:25.72,0:08:27.96,Default,,0,0,0,,What are you going to do\Nwith that balloon?
+Dialogue: 0,0:08:28.04,0:08:33.00,Default,,0,0,0,,Looks like I found a suitable method\Nto torture you.
+Dialogue: 0,0:08:33.08,0:08:34.28,Default,,0,0,0,,It exploded!
+Dialogue: 0,0:08:34.92,0:08:37.20,Default,,0,0,0,,It seems that you're afraid\Nof exploding balloons.
+Dialogue: 0,0:08:38.48,0:08:41.20,Default,,0,0,0,,Burst all the balloons\Nin front of his face!
+Dialogue: 0,0:08:44.00,0:08:45.72,Default,,0,0,0,,Please, don't do that! Don't!
+Dialogue: 0,0:09:02.64,0:09:04.20,Default,,0,0,0,,Enough…
+Dialogue: 0,0:09:06.28,0:09:08.80,Default,,0,0,0,,Wait! Not too big!
+Dialogue: 0,0:09:09.88,0:09:10.76,Default,,0,0,0,,It'll explode!
+Dialogue: 0,0:09:10.84,0:09:11.96,Default,,0,0,0,,Blow it bigger, Boss!
+Dialogue: 0,0:09:13.68,0:09:14.68,Default,,0,0,0,,Don't!
+Dialogue: 0,0:09:25.24,0:09:26.64,Default,,0,0,0,,Take this!
+Dialogue: 0,0:09:45.40,0:09:47.12,Default,,0,0,0,,How dare you?
+Dialogue: 0,0:09:47.20,0:09:48.68,Default,,0,0,0,,Probe! Attack him!
+Dialogue: 0,0:09:48.76,0:09:49.76,Default,,0,0,0,,Very well, Mr. Boss!
+Dialogue: 0,0:09:49.84,0:09:51.84,Default,,0,0,0,,Super Probe, attacking!
+Dialogue: 0,0:09:51.92,0:09:53.40,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:09:55.96,0:09:57.00,Default,,0,0,0,,Where did he go?
+Dialogue: 0,0:09:59.68,0:10:01.16,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:10:01.24,0:10:02.20,Default,,0,0,0,,I've got you!
+Dialogue: 0,0:10:13.16,0:10:14.88,Default,,0,0,0,,Who do you think you are?
+Dialogue: 0,0:10:15.96,0:10:17.16,Default,,0,0,0,,Why?
+Dialogue: 0,0:10:17.24,0:10:18.92,Default,,0,0,0,,Why are you doing this?
+Dialogue: 0,0:10:19.00,0:10:20.04,Default,,0,0,0,,Why?
+Dialogue: 0,0:10:20.72,0:10:23.00,Default,,0,0,0,,Actually…
+Dialogue: 0,0:10:23.08,0:10:24.24,Default,,0,0,0,,Actually, what?
+Dialogue: 0,0:10:24.84,0:10:26.00,Default,,0,0,0,,Actually!
+Dialogue: 0,0:10:26.08,0:10:28.24,Default,,0,0,0,,Actually, today is your birthday party!
+Dialogue: 0,0:10:29.16,0:10:30.08,Default,,0,0,0,,"Birthday party"?
+Dialogue: 0,0:10:34.76,0:10:37.24,Default,,0,0,0,,Is that true? My very own birthday party?
+Dialogue: 0,0:10:38.52,0:10:41.52,Default,,0,0,0,,He really believes that\Nthis is his birthday party.
+Dialogue: 0,0:10:41.60,0:10:43.00,Default,,0,0,0,,His memory is getting worse.
+Dialogue: 0,0:10:43.08,0:10:44.20,Default,,0,0,0,,Oh, right!
+Dialogue: 0,0:10:44.28,0:10:46.32,Default,,0,0,0,,This is your birthday party!
+Dialogue: 0,0:10:46.40,0:10:49.72,Default,,0,0,0,,He's right!\NAll that torturing was just an act!
+Dialogue: 0,0:10:49.80,0:10:51.24,Default,,0,0,0,,Wow, thanks!
+Dialogue: 0,0:10:51.32,0:10:53.16,Default,,0,0,0,,You guys are the best of friends!
+Dialogue: 0,0:10:53.24,0:10:57.08,Default,,0,0,0,,Mr. Boss!\NHe really thinks we are his friends!
+Dialogue: 0,0:10:59.12,0:11:00.92,Default,,0,0,0,,Friends, you say…
+Dialogue: 0,0:11:14.56,0:11:16.68,Default,,0,0,0,,{\an8}We have to find the last one, Tok.
+Dialogue: 0,0:11:17.44,0:11:19.20,Default,,0,0,0,,Their memory is getting worse.
+Dialogue: 0,0:11:23.28,0:11:24.48,Default,,0,0,0,,-Ouch!\N-Ouch!
+Dialogue: 0,0:11:25.76,0:11:27.36,Default,,0,0,0,,Hey, what are you doing?
+Dialogue: 0,0:11:27.44,0:11:29.84,Default,,0,0,0,,Knocking the memories\Nback into their heads!
+Dialogue: 0,0:11:29.92,0:11:33.08,Default,,0,0,0,,Are you serious? You can't make them\Nregain their memories this way!
+Dialogue: 0,0:11:33.16,0:11:34.24,Default,,0,0,0,,My poor grandchild.
+Dialogue: 0,0:11:35.16,0:11:37.04,Default,,0,0,0,,But it works on TV.
+Dialogue: 0,0:11:37.72,0:11:38.68,Default,,0,0,0,,Which TV show?
+Dialogue: 0,0:11:39.48,0:11:40.64,Default,,0,0,0,,I can't seem to recall…
+Dialogue: 0,0:11:47.92,0:11:49.68,Default,,0,0,0,,I wanted to help him remember, Tok!
+Dialogue: 0,0:11:52.88,0:11:54.28,Default,,0,0,0,,Have you two found BoBoiBoy?
+Dialogue: 0,0:11:54.36,0:11:55.52,Default,,0,0,0,,No, we haven't.
+Dialogue: 0,0:11:55.60,0:11:58.64,Default,,0,0,0,,We searched Adu Du's spaceship thoroughly,\Nbut no sign of him, right?
+Dialogue: 0,0:11:58.72,0:11:59.76,Default,,0,0,0,,She's right, Tok!
+Dialogue: 0,0:12:02.24,0:12:05.16,Default,,0,0,0,,TV… channel four…
+Dialogue: 0,0:12:05.24,0:12:07.28,Default,,0,0,0,,Oh no! What happened here?
+Dialogue: 0,0:12:08.64,0:12:10.08,Default,,0,0,0,,Ochobot did this.
+Dialogue: 0,0:12:18.08,0:12:20.56,Default,,0,0,0,,My grandchild, are you all right?
+Dialogue: 0,0:12:20.64,0:12:22.76,Default,,0,0,0,,What did Adu Du did to you, BoBoiBoy?
+Dialogue: 0,0:12:22.84,0:12:25.68,Default,,0,0,0,,BoBoiBoy? Who's that?
+Dialogue: 0,0:12:28.68,0:12:30.68,Default,,0,0,0,,I am Ada Da!
+Dialogue: 0,0:12:33.28,0:12:34.76,Default,,0,0,0,,His powers have multiplied!
+Dialogue: 0,0:12:35.84,0:12:37.48,Default,,0,0,0,,He has forgotten himself completely!
+Dialogue: 0,0:12:40.20,0:12:41.96,Default,,0,0,0,,Did it work? Have you remembered?
+Dialogue: 0,0:12:47.68,0:12:48.88,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:13:24.08,0:13:25.00,Default,,0,0,0,,You missed!
+Dialogue: 0,0:13:30.92,0:13:32.36,Default,,0,0,0,,Hot!
+Dialogue: 0,0:13:40.72,0:13:42.36,Default,,0,0,0,,Gopal! Are you all right?
+Dialogue: 0,0:13:44.24,0:13:46.84,Default,,0,0,0,,Why did you do that to Gopal?
+Dialogue: 0,0:13:46.92,0:13:49.16,Default,,0,0,0,,She's right.\NHe's your best friend, isn't he?
+Dialogue: 0,0:13:49.88,0:13:50.88,Default,,0,0,0,,Best friend?
+Dialogue: 0,0:13:53.32,0:13:56.84,Default,,0,0,0,,His best friend is me, Adu Du!
+Dialogue: 0,0:13:57.76,0:13:59.44,Default,,0,0,0,,This is Adu Du.
+Dialogue: 0,0:13:59.52,0:14:01.08,Default,,0,0,0,,And Ada Da!
+Dialogue: 0,0:14:01.16,0:14:03.80,Default,,0,0,0,,The best of friends,\Nuntil death do they part!
+Dialogue: 0,0:14:04.40,0:14:07.24,Default,,0,0,0,,You! What have you done to my grandchild?
+Dialogue: 0,0:14:07.84,0:14:09.80,Default,,0,0,0,,Oh, nothing…
+Dialogue: 0,0:14:09.88,0:14:12.48,Default,,0,0,0,,I just told him the truth!
+Dialogue: 0,0:14:13.12,0:14:14.60,Default,,0,0,0,,The truth?
+Dialogue: 0,0:14:14.68,0:14:17.12,Default,,0,0,0,,I thought we just told him\Nmade-up stories, Mr. Boss?
+Dialogue: 0,0:14:17.20,0:14:18.76,Default,,0,0,0,,Seriously? Can you just shut it?
+Dialogue: 0,0:14:19.64,0:14:21.80,Default,,0,0,0,,Yes. The truth.
+Dialogue: 0,0:14:21.88,0:14:23.88,Default,,0,0,0,,The truth is that I am his best friend.
+Dialogue: 0,0:14:23.96,0:14:26.28,Default,,0,0,0,,And all of you are his nemeses!
+Dialogue: 0,0:14:26.36,0:14:27.92,Default,,0,0,0,,You lying square-head!
+Dialogue: 0,0:14:28.96,0:14:30.76,Default,,0,0,0,,Powerful Punch!
+Dialogue: 0,0:14:39.48,0:14:41.44,Default,,0,0,0,,Have you gone insane, BoBoiBoy?
+Dialogue: 0,0:14:41.52,0:14:42.64,Default,,0,0,0,,He is insane.
+Dialogue: 0,0:14:42.72,0:14:43.92,Default,,0,0,0,,Insanely cool!
+Dialogue: 0,0:14:49.16,0:14:51.24,Default,,0,0,0,,Throw these tires high up in the air!
+Dialogue: 0,0:14:52.68,0:14:55.68,Default,,0,0,0,,Gopal!\NTransmute those tires into solid food!
+Dialogue: 0,0:14:55.76,0:14:57.72,Default,,0,0,0,,Okay, no problem!
+Dialogue: 0,0:14:57.80,0:15:03.40,Default,,0,0,0,,Transmuting into Yaya's cookies!
+Dialogue: 0,0:15:03.48,0:15:05.44,Default,,0,0,0,,Why my cookies?
+Dialogue: 0,0:15:06.04,0:15:07.48,Default,,0,0,0,,Your cookies are hard.
+Dialogue: 0,0:15:07.56,0:15:08.48,Default,,0,0,0,,What?
+Dialogue: 0,0:15:08.56,0:15:10.84,Default,,0,0,0,,Yaya!\NSend those cookies flying at BoBoiBoy!
+Dialogue: 0,0:15:18.88,0:15:21.12,Default,,0,0,0,,Taste the wrath of Yaya's cookies!
+Dialogue: 0,0:15:21.88,0:15:24.12,Default,,0,0,0,,Are you saying my cookies\Nare pure torture?
+Dialogue: 0,0:15:25.28,0:15:26.44,Default,,0,0,0,,No, I'm not!
+Dialogue: 0,0:15:27.28,0:15:29.36,Default,,0,0,0,,Look! Someone wants to buy your cookies!
+Dialogue: 0,0:15:29.44,0:15:32.04,Default,,0,0,0,,Where? Do they want one or two packets?
+Dialogue: 0,0:15:36.08,0:15:37.56,Default,,0,0,0,,You fool!
+Dialogue: 0,0:15:38.56,0:15:39.88,Default,,0,0,0,,BoBoiBoy is escaping!
+Dialogue: 0,0:15:39.96,0:15:41.72,Default,,0,0,0,,Don't you try changing the subject!
+Dialogue: 0,0:15:49.52,0:15:50.36,Default,,0,0,0,,Ouch…
+Dialogue: 0,0:15:50.44,0:15:52.08,Default,,0,0,0,,I told you so.
+Dialogue: 0,0:15:53.80,0:15:55.96,Default,,0,0,0,,Curses! Running--
+Dialogue: 0,0:16:02.04,0:16:04.00,Default,,0,0,0,,Is that BoBoiBoy's real potential?
+Dialogue: 0,0:16:07.96,0:16:09.48,Default,,0,0,0,,Oh no! Where is he?
+Dialogue: 0,0:16:22.36,0:16:24.08,Default,,0,0,0,,Now, Tok Aba…
+Dialogue: 0,0:16:24.60,0:16:27.28,Default,,0,0,0,,Tell me the secret of your cocoa recipe!
+Dialogue: 0,0:16:27.36,0:16:28.68,Default,,0,0,0,,Don't count on it!
+Dialogue: 0,0:16:29.52,0:16:30.80,Default,,0,0,0,,Stubborn, are we?
+Dialogue: 0,0:16:31.64,0:16:33.72,Default,,0,0,0,,Tok Aba will never tell you anything!
+Dialogue: 0,0:16:33.80,0:16:37.36,Default,,0,0,0,,Looks like I'll have to use force…
+Dialogue: 0,0:16:37.44,0:16:38.76,Default,,0,0,0,,That of my dear friend!
+Dialogue: 0,0:16:40.60,0:16:43.20,Default,,0,0,0,,Don't. I am your grandfather, BoBoiBoy!
+Dialogue: 0,0:16:43.28,0:16:44.72,Default,,0,0,0,,Grandfather?
+Dialogue: 0,0:16:44.80,0:16:47.16,Default,,0,0,0,,Yes. You're my grandchild.
+Dialogue: 0,0:16:47.88,0:16:50.52,Default,,0,0,0,,Grandchild, man-child.\NDon't listen to him!
+Dialogue: 0,0:16:51.16,0:16:53.48,Default,,0,0,0,,Get that secret recipe!
+Dialogue: 0,0:16:53.56,0:16:55.36,Default,,0,0,0,,Tell me the secret recipe.
+Dialogue: 0,0:16:56.44,0:16:57.56,Default,,0,0,0,,Don't, BoBoiBoy!
+Dialogue: 0,0:16:57.64,0:16:59.36,Default,,0,0,0,,Earth Pillar!
+Dialogue: 0,0:17:03.00,0:17:05.00,Default,,0,0,0,,How dare you hurt him?
+Dialogue: 0,0:17:05.08,0:17:06.80,Default,,0,0,0,,Huh? Who are you?
+Dialogue: 0,0:17:06.88,0:17:08.60,Default,,0,0,0,,Why do you look like me?
+Dialogue: 0,0:17:08.68,0:17:09.76,Default,,0,0,0,,You ungrateful brat!
+Dialogue: 0,0:17:09.84,0:17:12.16,Default,,0,0,0,,You're BoBoiBoy, just like the both of us!
+Dialogue: 0,0:17:12.24,0:17:14.12,Default,,0,0,0,,Just like you two?
+Dialogue: 0,0:17:14.84,0:17:16.60,Default,,0,0,0,,More attempts to lie!
+Dialogue: 0,0:17:16.68,0:17:18.52,Default,,0,0,0,,Don't listen to them!
+Dialogue: 0,0:17:18.60,0:17:21.36,Default,,0,0,0,,It's true.\NThey just want to steal your identity!
+Dialogue: 0,0:17:22.16,0:17:23.36,Default,,0,0,0,,How dare you?
+Dialogue: 0,0:17:23.44,0:17:25.48,Default,,0,0,0,,Crush them all now!
+Dialogue: 0,0:17:25.56,0:17:26.92,Default,,0,0,0,,Thunder Ball!
+Dialogue: 0,0:17:29.40,0:17:31.28,Default,,0,0,0,,Howling Wind!
+Dialogue: 0,0:17:37.20,0:17:38.32,Default,,0,0,0,,Where did he go?
+Dialogue: 0,0:17:38.40,0:17:39.28,Default,,0,0,0,,Over here!
+Dialogue: 0,0:17:39.36,0:17:41.44,Default,,0,0,0,,Thunderstorm Kick!
+Dialogue: 0,0:17:53.44,0:17:54.96,Default,,0,0,0,,Hurry! Take him down!
+Dialogue: 0,0:17:55.04,0:17:57.04,Default,,0,0,0,,Typhoon Uppercut!
+Dialogue: 0,0:17:59.12,0:18:00.92,Default,,0,0,0,,Earth Grab!
+Dialogue: 0,0:18:03.56,0:18:04.96,Default,,0,0,0,,Sidewinder Storm!
+Dialogue: 0,0:18:05.04,0:18:06.92,Default,,0,0,0,,Rock Toss!
+Dialogue: 0,0:18:12.60,0:18:14.32,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:18:14.40,0:18:15.80,Default,,0,0,0,,My turn.
+Dialogue: 0,0:18:20.72,0:18:21.84,Default,,0,0,0,,You missed!
+Dialogue: 0,0:18:21.92,0:18:23.44,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:18:29.40,0:18:30.60,Default,,0,0,0,,Earth Slam!
+Dialogue: 0,0:18:45.68,0:18:47.20,Default,,0,0,0,,Lightning Shine!
+Dialogue: 0,0:18:49.92,0:18:51.08,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:18:51.16,0:18:53.52,Default,,0,0,0,,Thunder Ball!
+Dialogue: 0,0:18:57.24,0:18:58.60,Default,,0,0,0,,Finally!
+Dialogue: 0,0:18:58.68,0:19:00.08,Default,,0,0,0,,Destroy them!
+Dialogue: 0,0:19:06.84,0:19:08.36,Default,,0,0,0,,That's insanely cool!
+Dialogue: 0,0:19:10.92,0:19:11.92,Default,,0,0,0,,Don't…
+Dialogue: 0,0:19:12.00,0:19:13.80,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:19:13.88,0:19:15.20,Default,,0,0,0,,"Awesome"?
+Dialogue: 0,0:19:20.32,0:19:23.12,Default,,0,0,0,,I feel like I've heard that before.
+Dialogue: 0,0:19:24.04,0:19:25.48,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:25.56,0:19:26.88,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:26.96,0:19:28.56,Default,,0,0,0,,Truly awesome.
+Dialogue: 0,0:19:28.64,0:19:29.88,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:29.96,0:19:31.36,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:31.44,0:19:32.76,Default,,0,0,0,,-Awesome.\N-Awesome.
+Dialogue: 0,0:19:32.84,0:19:34.44,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:19:35.12,0:19:36.48,Default,,0,0,0,,Awesome?
+Dialogue: 0,0:19:36.56,0:19:39.08,Default,,0,0,0,,I am BoBoiBoy!
+Dialogue: 0,0:19:39.80,0:19:41.52,Default,,0,0,0,,Tok Aba! He's starting to remember!
+Dialogue: 0,0:19:41.60,0:19:43.68,Default,,0,0,0,,What? You're not BoBoiBoy!
+Dialogue: 0,0:19:43.76,0:19:44.84,Default,,0,0,0,,You're Ada Da!
+Dialogue: 0,0:19:45.80,0:19:48.40,Default,,0,0,0,,Tok Abu! What are you doing here, Tok Abu?
+Dialogue: 0,0:19:48.48,0:19:50.72,Default,,0,0,0,,There's still a couple of screws loose.
+Dialogue: 0,0:19:51.48,0:19:53.12,Default,,0,0,0,,Ying and Mimi are here too?
+Dialogue: 0,0:19:53.80,0:19:55.00,Default,,0,0,0,,Mimi, again?
+Dialogue: 0,0:19:56.88,0:19:59.24,Default,,0,0,0,,What happened to you guys?
+Dialogue: 0,0:19:59.32,0:20:01.28,Default,,0,0,0,,Adu Du! He tricked you!
+Dialogue: 0,0:20:01.36,0:20:04.56,Default,,0,0,0,,He used you to defeat us all.
+Dialogue: 0,0:20:04.64,0:20:07.76,Default,,0,0,0,,Blast it!\NHow could he recover his memories?
+Dialogue: 0,0:20:07.84,0:20:09.92,Default,,0,0,0,,You! You tricked me!
+Dialogue: 0,0:20:10.56,0:20:12.04,Default,,0,0,0,,I did not!
+Dialogue: 0,0:20:12.12,0:20:13.20,Default,,0,0,0,,Then what did you do?
+Dialogue: 0,0:20:13.28,0:20:16.04,Default,,0,0,0,,-We were just being slightly dishonest.\N-Slightly dishonest?
+Dialogue: 0,0:20:16.12,0:20:17.40,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:20:18.24,0:20:19.64,Default,,0,0,0,,No, BoBoiBoy!
+Dialogue: 0,0:20:24.00,0:20:25.88,Default,,0,0,0,,I'll be back!
+Dialogue: 0,0:20:28.84,0:20:30.52,Default,,0,0,0,,Good thing you're safe.
+Dialogue: 0,0:20:32.12,0:20:34.32,Default,,0,0,0,,It was lucky Probe said "awesome"\Njust now.
+Dialogue: 0,0:20:34.40,0:20:37.16,Default,,0,0,0,,If not, you'd have become "Ada Da."
+Dialogue: 0,0:20:38.76,0:20:40.20,Default,,0,0,0,,So, you still don't remember?
+Dialogue: 0,0:20:40.28,0:20:42.44,Default,,0,0,0,,Enough! You guys have to recombine!
+Dialogue: 0,0:20:42.52,0:20:44.28,Default,,0,0,0,,Otherwise, your memory will get worse.
+Dialogue: 0,0:20:44.36,0:20:45.88,Default,,0,0,0,,-Hurry!\N-All right.
+Dialogue: 0,0:20:45.96,0:20:49.00,Default,,0,0,0,,BoBoiBoy Elemental Combine!
+Dialogue: 0,0:20:49.08,0:20:51.00,Default,,0,0,0,,Awesome. Tok Aba!
+Dialogue: 0,0:20:51.08,0:20:52.80,Default,,0,0,0,,My grandchild!
+Dialogue: 0,0:21:55.76,0:22:00.92,Default,,0,0,0,,Subtitle translation by:
